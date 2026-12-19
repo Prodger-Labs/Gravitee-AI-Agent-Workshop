@@ -11,7 +11,7 @@ dependencies = [
   "fastapi==0.166.0",
   "uvicorn==0.45.0",
   "pydantic==2.13.3",
-  "pyyaml==6.0.4",
+  "pyyaml==6.0.5",
   "email-validator==2.4.0",
 ]
 
