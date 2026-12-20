@@ -11,7 +11,7 @@ dependencies = [
   "a2a-sdk[sql]==1.4.1",
   "packaging==26.1",
   "mcp==1.30.0",
-  "openai==2.32.0",
+  "openai==2.54.0",
   "python-dotenv==1.2.4",
   "httpx==0.29.0",
   "uvicorn==0.45.0",
