@@ -10,7 +10,7 @@ requires-python = ">=3.14"
 dependencies = [
   "fastapi==0.168.4",
   "uvicorn==0.45.0",
-  "pydantic==2.13.3",
+  "pydantic==2.14.4",
   "pyyaml==6.0.5",
   "email-validator==2.4.0",
 ]
